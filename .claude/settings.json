@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Higgsfield",
+      "mcp__higgsfield",
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(git pull:*)",
+      "Bash(git status:*)",
+      "Bash(git log:*)",
+      "Bash(git rm:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(date:*)",
+      "Bash(rm VERROU.txt)"
+    ],
+    "deny": [
+      "mcp__Higgsfield__sandbox_exec",
+      "mcp__Higgsfield__generate_video",
+      "mcp__Higgsfield__generate_video_batch",
+      "mcp__Higgsfield__upscale_image",
+      "mcp__Higgsfield__upscale_video",
+      "mcp__higgsfield__sandbox_exec",
+      "mcp__higgsfield__generate_video",
+      "mcp__higgsfield__generate_video_batch",
+      "mcp__higgsfield__upscale_image",
+      "mcp__higgsfield__upscale_video"
+    ]
+  }
+}
